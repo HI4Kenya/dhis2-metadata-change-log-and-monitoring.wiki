@@ -1,0 +1,1 @@
+DHIS2 Metadata Change Log & Monitoring application utilizes the Metadata Audit feature, which is available from Version 2.8 and above.
