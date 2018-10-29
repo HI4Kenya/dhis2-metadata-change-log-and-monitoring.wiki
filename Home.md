@@ -19,8 +19,8 @@ Log into your DHIS2 instance. On the Apps Menu, search for the Metadata Audit ap
 
 ![Landing Page](./landing-page.PNG)
 
-This page displays the types of metadata in dhis2 that one would like to track. It also shows two highlights;
+This page displays all the types of metadata in DHIS2 that are being tracked, with some edit highlights.
 
-1.The recent highlight. This shows the most latest updates perfomed on the metadata,the time it was edited and the user that made the changes.
+To view the history of a specific metadata, navigate to it's location, then click on the _view history_ button. This will redirect you to a new page where the history of the metadata will be displayed.
 
-2.The popular highlight. This shows the most edited metadata,the number of edits made and the user that made the changes.
+![History](./history.PNG)
