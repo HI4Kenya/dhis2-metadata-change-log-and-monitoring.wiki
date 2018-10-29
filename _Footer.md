@@ -1,1 +1,0 @@
-DHIS2 Metadata Change Log & Monitoring application by University of Nairobi, Health IT.
