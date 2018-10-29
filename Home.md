@@ -17,10 +17,10 @@ Proposal: Have an application that will be able to keep track of the major metad
 ### Getting Started
 Log into your DHIS2 instance. On the Apps Menu, search for the Metadata Audit app.
 
-![Landing Page](./landing-page.PNG)
+![Landing Page](https://imagez.to/i/Z9tcFF1W.)
 
 This page displays all the types of metadata in DHIS2 that are being tracked, with some edit highlights.
 
 To view the history of a specific metadata, navigate to it's location, then click on the _view history_ button. This will redirect you to a new page where the history of the metadata will be displayed.
 
-![History](./history.PNG)
+![History](https://imagez.to/i/qZUEEJtS.png)
