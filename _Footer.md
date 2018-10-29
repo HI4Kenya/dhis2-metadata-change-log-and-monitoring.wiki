@@ -1,1 +1,1 @@
-DHIS2 Metadata Change Log & Monitoring application utilizes the Metadata Audit feature, which is available from Version 2.8 and above.
+DHIS2 Metadata Change Log & Monitoring application by University of Nairobi, Health IT.
